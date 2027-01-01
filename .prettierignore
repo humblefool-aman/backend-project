@@ -1,0 +1,9 @@
+// List of files to ignore for prettier formatting
+
+*.env
+.env
+.env.*
+
+/.vscode
+/node_modules
+./dist
